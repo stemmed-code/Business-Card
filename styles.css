@@ -1,0 +1,27 @@
+body {
+    margin: 20px;
+    text-align: center;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    
+}
+
+.avator {
+    width: 150px;
+    border-radius: 50%;
+}
+
+.card {
+    display: flex;
+    padding:20px;
+    margin-right: auto;
+    margin-left: auto;
+    justify-content: space-around;
+    width: 400px;
+    background: rgb(121, 218, 231);
+    border-radius: 15px;
+    border-bottom: 5px solid black;
+}
+.border-blue {
+    
+    
+}
